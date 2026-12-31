@@ -1,0 +1,171 @@
+# Aozora Bunko Stylometry & Diachronic Analysis Configuration
+
+paths:
+  raw_dir: data/raw
+  raw_texts_dir: data/raw/texts
+  cleaned_dir: data/cleaned
+  metadata_dir: data/metadata
+  processed_dir: data/processed
+  reports_dir: reports
+  catalog_file: data/raw/list_person_all_extended_utf8.csv
+  filtered_catalog_file: data/processed/catalog_filtered.parquet
+  enriched_catalog_file: data/processed/catalog_enriched.parquet
+  author_gender_file: data/metadata/author_gender.csv
+  features_parquet: data/processed/work_features.parquet
+  features_csv: data/processed/work_features.csv
+
+fetch:
+  # Catalog CSV zip (aozora.gr.jp official UTF-8 extended catalog)
+  catalog_zip_url: "https://www.aozora.gr.jp/index_pages/list_person_all_extended_utf8.zip"
+  catalog_fallback_url: "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/index_pages/list_person_all_extended_utf8.zip"
+  # Preferred bulk mirror: shallow clone of aozorahack/aozorabunko_text (~250MB, zero load on aozora.gr.jp)
+  use_git_mirror: true
+  git_mirror_url: "https://github.com/aozorahack/aozorabunko_text.git"
+  git_mirror_dir: "data/raw/aozorabunko_text_mirror"
+  # Fallback per-file HTTP settings (only used for works absent from the git mirror)
+  use_github_mirror: false
+  github_raw_base: "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/"
+  aozora_base: "https://www.aozora.gr.jp/"
+  fetch_workers: 1
+  github_delay_sec: 0.05
+  request_delay_sec: 0.50
+  timeout_sec: 30
+  max_retries: 3
+  user_agent: "AozoraStylometryResearchPipeline/1.0 (academic stylometry analysis)"
+
+corpus_filter:
+  # Include only public-domain works ("なし")
+  only_public_domain: true
+  # Orthography types to include (e.g. ["新字新仮名"], or add "旧字旧仮名" / "新字旧仮名")
+  allowed_orthographies:
+    - "新字新仮名"
+  # Author role filter: keep only primary authors ("著者")
+  only_author_role: true
+  # Exclude works that have a translator ("翻訳者") listed in the full catalog
+  exclude_translations: true
+  # Optional NDC classification prefixes (e.g. ["913"] for Japanese fiction only; empty list = all genres)
+  ndc_prefixes:
+    - "913"
+  # Minimum / maximum cleaned text length (in characters, excluding whitespace)
+  min_text_chars: 500
+  max_text_chars: null
+  # Sampling behavior when --limit is specified:
+  #   "known_authors": prioritize works by authors present in author_gender.csv, balanced across authors/eras
+  #   "balanced": balance across authors
+  #   "head": take first N rows as-is
+  #   "random": random sample with fixed seed
+  limit_sampling_mode: "known_authors"
+  max_works_per_author_on_limit: 3
+  random_seed: 42
+
+cleaning:
+  # Encoding fallback order when decoding downloaded text files
+  encodings:
+    - "cp932"
+    - "shift_jis"
+    - "utf-8"
+    - "euc_jp"
+  # Remove Ruby annotations 《...》 and marker ｜
+  remove_ruby: true
+  # Remove editor notes ［＃...］
+  remove_notes: true
+  # Normalize whitespace / full-width spaces
+  normalize_newlines: true
+
+metadata:
+  # Era classification mode: "historical" (uses era_bins below) or "decade" (10-year bins)
+  era_mode: "historical"
+  decade_min_year: 1870
+  decade_max_year: 1970
+  # Fallback offset when publication/first-appearance year is missing: birth_year + offset
+  birth_year_fallback_offset: 30
+  era_bins:
+    - label: "明治前期"
+      start: 1868
+      end: 1890
+    - label: "明治後期"
+      start: 1891
+      end: 1912
+    - label: "大正"
+      start: 1913
+      end: 1926
+    - label: "昭和戦前"
+      start: 1927
+      end: 1945
+    - label: "昭和戦後"
+      start: 1946
+      end: 1989
+  # How to handle works whose author gender is unknown ("unknown"):
+  #   "separate": keep as "unknown" group in tables/plots
+  #   "exclude": exclude from gender-stratified summaries and plots
+  unknown_gender_policy: "exclude"
+
+analysis:
+  # Tokenizer backend: "fugashi" (default, UniDic-lite) or "sudachi" (optional pluggable backend)
+  tokenizer_backend: "fugashi"
+  # Sentence length thresholds (characters)
+  short_sentence_max_chars: 20
+  long_sentence_min_chars: 60
+  # MATTR (Moving-Average Type-Token Ratio) window size in tokens
+  mattr_window_size: 1000
+  # Whether to also compute separate narrative vs. dialogue sentence stats
+  separate_dialogue_narrative: true
+  # Optional chunk-level output (set chunk_size_chars > 0 to also export chunk_features.parquet)
+  chunk_size_chars: 0
+  # Number of worker processes for parallel morphological analysis (1 = sequential, 0 = auto)
+  n_workers: 1
+
+visualization:
+  dpi: 150
+  figure_format: "png"
+  # Preferred Japanese font families (checked in order)
+  font_families:
+    - "Hiragino Sans"
+    - "Hiragino Kaku Gothic ProN"
+    - "YuGothic"
+    - "IPAexGothic"
+    - "Noto Sans CJK JP"
+    - "AppleGothic"
+  # Metrics to plot in era x gender trend charts
+  trend_metrics:
+    - column: "mean_sentence_chars"
+      label: "平均文長（文字数）"
+    - column: "kanji_ratio"
+      label: "漢字比率"
+    - column: "kango_ratio"
+      label: "漢語比率（UniDic語種）"
+    - column: "mvr"
+      label: "修飾語/動詞比（MVR）"
+    - column: "adj_total_ratio"
+      label: "形容詞・形状詞比率"
+    - column: "dialogue_ratio"
+      label: "会話文比率"
+    - column: "mattr"
+      label: "語彙多様性（MATTR）"
+    - column: "comma_per_sentence"
+      label: "1文あたり読点数"
+  # Metrics for correlation heatmap & PCA
+  multivariate_metrics:
+    - "mean_sentence_chars"
+    - "comma_per_sentence"
+    - "dialogue_ratio"
+    - "kanji_ratio"
+    - "hiragana_ratio"
+    - "katakana_ratio"
+    - "mean_kanji_run_len"
+    - "noun_ratio"
+    - "verb_ratio"
+    - "adj_total_ratio"
+    - "mvr"
+    - "mattr"
+    - "guiraud_index"
+    - "kango_ratio"
+    - "wago_ratio"
+    - "gairaigo_ratio"
+    - "function_word_ratio"
+    - "conj_particle_ratio"
+    - "case_particle_ratio"
+  # Generate PCA stylometric space plot
+  enable_pca: true
+  # Aggregation weighting: generate both work-level ("micro") and author-averaged ("macro") outputs
+  min_group_n_for_ci: 2

@@ -1,0 +1,17 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large reproducible raw & cleaned corpora (regenerate via `python run_pipeline.py --step fetch,clean`)
+data/raw/
+data/cleaned/

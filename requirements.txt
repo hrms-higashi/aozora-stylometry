@@ -1,0 +1,25 @@
+# Core morphological analysis (UniDic via fugashi)
+fugashi>=1.3.0
+unidic-lite>=1.0.8
+
+# Data processing & statistics
+pandas>=2.1.0
+pyarrow>=14.0.0
+numpy>=1.26.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+PyYAML>=6.0.1
+requests>=2.31.0
+tqdm>=4.66.0
+
+# Optional backends / extensions (uncomment if needed):
+# sudachipy>=0.6.8
+# sudachidict-core>=20240409
+# plotly>=5.20.0
+# umap-learn>=0.5.5

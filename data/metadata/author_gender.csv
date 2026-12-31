@@ -1,0 +1,223 @@
+author_name,person_id,gender,birth_year,death_year,source,notes
+樋口 一葉,,female,1872,1896,manual_seed,明治期の代表的女性作家
+与謝野 晶子,,female,1878,1942,manual_seed,歌人・作家
+田村 俊子,,female,1884,1945,manual_seed,明治・大正期の女性作家
+岡本 かの子,,female,1889,1939,manual_seed,大正・昭和戦前の女性作家
+宮本 百合子,,female,1899,1951,manual_seed,大正・昭和期の女性作家
+林 芙美子,,female,1903,1951,manual_seed,昭和戦前・戦後の女性作家
+尾崎 翠,,female,1896,1971,manual_seed,昭和戦前の女性作家
+素木 しづ,,female,1895,1918,manual_seed,大正期の女性作家
+伊藤 野枝,,female,1895,1923,manual_seed,大正期の女性作家
+矢田 津世子,,female,1907,1944,manual_seed,昭和戦前の女性作家
+久坂 葉子,,female,1931,1952,manual_seed,昭和戦後の女性作家
+清水 紫琴,,female,1868,1933,manual_seed,明治期の女性作家
+長谷川 時雨,,female,1879,1941,manual_seed,明治・大正・昭和期の女性作家
+村山 籌子,,female,1903,1946,manual_seed,大正・昭和期の童話作家
+北田 薄氷,,female,1876,1900,manual_seed,明治期の女性作家
+三宅 花圃,,female,1868,1943,manual_seed,明治期の女性作家
+若松 賤子,,female,1864,1896,manual_seed,明治期の女性作家・翻訳家
+水野 仙子,,female,1888,1919,manual_seed,明治・大正期の女性作家
+壺井 栄,,female,1899,1967,manual_seed,昭和戦前・戦後の女性作家
+夏目 漱石,,male,1867,1916,manual_seed,明治・大正期の男性作家
+森 鴎外,,male,1862,1922,manual_seed,明治・大正期の男性作家
+芥川 竜之介,,male,1892,1927,manual_seed,大正期の男性作家
+太宰 治,,male,1909,1948,manual_seed,昭和戦前・戦後の男性作家
+宮沢 賢治,,male,1896,1933,manual_seed,大正・昭和戦前の男性作家
+梶井 基次郎,,male,1901,1932,manual_seed,大正・昭和戦前の男性作家
+中島 敦,,male,1909,1942,manual_seed,昭和戦前の男性作家
+坂口 安吾,,male,1906,1955,manual_seed,昭和戦前・戦後の男性作家
+織田 作之助,,male,1913,1947,manual_seed,昭和戦前・戦後の男性作家
+夢野 久作,,male,1889,1936,manual_seed,大正・昭和戦前の男性作家
+江戸川 乱歩,,male,1894,1965,manual_seed,大正・昭和期の男性作家
+泉 鏡花,,male,1873,1939,manual_seed,明治・大正・昭和期の男性作家
+島崎 藤村,,male,1872,1943,manual_seed,明治・大正・昭和期の男性作家
+国木田 独歩,,male,1871,1908,manual_seed,明治期の男性作家
+尾崎 紅葉,,male,1868,1903,manual_seed,明治期の男性作家
+二葉亭 四迷,,male,1864,1909,manual_seed,明治期の男性作家
+幸田 露伴,,male,1867,1947,manual_seed,明治・大正・昭和期の男性作家
+田山 花袋,,male,1872,1930,manual_seed,明治・大正期の男性作家
+有島 武郎,,male,1878,1923,manual_seed,明治・大正期の男性作家
+菊池 寛,,male,1888,1948,manual_seed,大正・昭和期の男性作家
+横光 利一,,male,1898,1947,manual_seed,大正・昭和期の男性作家
+小林 多喜二,,male,1903,1933,manual_seed,昭和戦前の男性作家
+堀 辰雄,,male,1904,1953,manual_seed,昭和戦前・戦後の男性作家
+新美 南吉,,male,1913,1943,manual_seed,昭和戦前の男性作家
+久生 十蘭,,male,1902,1957,manual_seed,昭和戦前・戦後の男性作家
+海野 十三,,male,1897,1949,manual_seed,昭和戦前・戦後の男性作家
+山本 周五郎,,male,1903,1967,manual_seed,昭和戦前・戦後の男性作家
+豊島 与志雄,,male,1890,1955,manual_seed,大正・昭和期の男性作家
+室生 犀星,,male,1889,1962,manual_seed,大正・昭和期の男性作家
+佐藤 春夫,,male,1892,1964,manual_seed,大正・昭和期の男性作家
+徳田 秋声,,male,1872,1943,manual_seed,明治・大正・昭和期の男性作家
+正宗 白鳥,,male,1879,1962,manual_seed,明治・大正・昭和期の男性作家
+小川 未明,001475,male,1882,1961,wikidata_sparql,Wikidata Q343215
+野村 胡堂,001670,male,1882,1963,wikidata_sparql,Wikidata Q6425512
+田中 貢太郎,000154,male,1880,1941,wikidata_sparql,Wikidata Q11575975
+岡本 綺堂,000082,male,1872,1939,wikidata_sparql,Wikidata Q2743605
+吉川 英治,001562,male,1892,1962,wikidata_sparql,Wikidata Q221957
+国枝 史郎,000255,male,1887,1943,wikidata_sparql,Wikidata Q11420990
+小酒井 不木,000262,male,1890,1929,wikidata_sparql,Wikidata Q10529097
+佐々木 味津三,000111,male,1896,1934,wikidata_sparql,Wikidata Q6883414
+楠山 正雄,000329,male,1884,1950,wikidata_sparql,Wikidata Q11541180
+中里 介山,000283,male,1885,1944,wikidata_sparql,Wikidata Q11367378
+佐々木 邦,001750,male,1883,1964,wikidata_sparql,Wikidata Q11382417
+佐左木 俊郎,000134,male,1900,1933,wikidata_sparql,Wikidata Q339670
+林 不忘,000290,male,1900,1935,wikidata_sparql,Wikidata Q142444
+谷崎 潤一郎,001383,male,1886,1965,wikidata_sparql,Wikidata Q316213
+山川 方夫,001801,male,1930,1965,wikidata_sparql,Wikidata Q11468286
+原 民喜,000293,male,1905,1951,wikidata_sparql,Wikidata Q248244
+渡辺 温,000020,male,1902,1930,wikidata_sparql,Wikidata Q7091197
+蘭 郁二郎,000325,male,1913,1944,wikidata_sparql,Wikidata Q11625260
+黒島 伝治,000037,male,1898,1943,wikidata_sparql,Wikidata Q376499
+平林 初之輔,000221,male,1892,1931,wikidata_sparql,Wikidata Q11483108
+大倉 燁子,001669,female,1886,1960,wikidata_sparql,Wikidata Q11432397
+小栗 虫太郎,000125,male,1901,1946,wikidata_sparql,Wikidata Q6941274
+永井 荷風,001341,male,1879,1959,wikidata_sparql,Wikidata Q530588
+竹久 夢二,000212,male,1884,1934,wikidata_sparql,Wikidata Q1386248
+大阪 圭吉,000236,male,1912,1945,wikidata_sparql,Wikidata Q10536171
+三遊亭 円朝,000989,male,1839,1900,wikidata_sparql,Wikidata Q3494527
+香倶土 三鳥,000967,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+小山 清,001867,male,1911,1965,wikidata_sparql,Wikidata Q11459912
+伊藤 左千夫,000058,male,1864,1913,wikidata_sparql,Wikidata Q176579
+甲賀 三郎,000260,male,1893,1945,wikidata_sparql,Wikidata Q11577982
+牧 逸馬,000304,male,1900,1935,wikidata_sparql,Wikidata Q142444
+梅崎 春生,001798,male,1915,1965,wikidata_sparql,Wikidata Q11538465
+海若 藍平,000966,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+谷 譲次,000272,male,1900,1935,wikidata_sparql,Wikidata Q142444
+橘 外男,001397,male,1894,1959,wikidata_sparql,Wikidata Q11544223
+直木 三十五,000216,male,1891,1934,wikidata_sparql,Wikidata Q461472
+吉行 エイスケ,000043,male,1906,1940,wikidata_sparql,Wikidata Q3049514
+葉山 嘉樹,000031,male,1894,1945,wikidata_sparql,Wikidata Q930489
+浜尾 四郎,000289,male,1896,1935,wikidata_sparql,Wikidata Q10532392
+水野 葉舟,000941,male,1883,1947,wikidata_sparql,Wikidata Q11549466
+犬田 卯,001289,male,1891,1957,wikidata_sparql,Wikidata Q11571238
+尾崎 士郎,001753,male,1898,1964,wikidata_sparql,Wikidata Q11465191
+鈴木 三重吉,000107,male,1882,1936,wikidata_sparql,Wikidata Q328931
+江見 水蔭,000448,male,1869,1934,wikidata_sparql,Wikidata Q3503156
+松本 泰,000308,male,1887,1939,wikidata_sparql,Wikidata Q11531166
+徳永 直,001308,male,1899,1958,wikidata_sparql,Wikidata Q432971
+佐藤 垢石,001248,male,1888,1956,wikidata_sparql,Wikidata Q11383867
+葛西 善蔵,000984,male,1887,1928,wikidata_sparql,Wikidata Q532947
+下村 千秋,001205,male,1893,1955,wikidata_sparql,Wikidata Q11360967
+近松 秋江,000275,male,1876,1944,wikidata_sparql,Wikidata Q1072604
+酒井 嘉七,001142,male,1903,1946,wikidata_sparql,Wikidata Q101200558
+土原 耕作,001262,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+下村 湖人,001097,male,1884,1955,wikidata_sparql,Wikidata Q9383931
+橋本 五郎,000900,male,1903,1948,wikidata_sparql,Wikidata Q11543821
+本庄 陸男,000303,male,1905,1939,wikidata_sparql,Wikidata Q11520326
+正岡 容,001313,male,1904,1958,wikidata_sparql,Wikidata Q11545433
+北村 四海,001357,male,1871,1927,wikidata_sparql,Wikidata Q106480854
+邦枝 完二,001261,male,1892,1956,wikidata_sparql,Wikidata Q11643000
+牧野 信一,000183,male,1896,1936,wikidata_sparql,Wikidata Q597627
+小山内 薫,000479,male,1881,1928,wikidata_sparql,Wikidata Q975606
+岩村 透,001353,male,1870,1917,wikidata_sparql,Wikidata Q11475178
+水上 滝太郎,000800,male,1887,1940,wikidata_search_api,Wikidata Q1740328
+金 史良,000252,male,1914,1950,wikidata_sparql,Wikidata Q4967613
+田中 英光,000126,male,1913,1949,wikidata_sparql,Wikidata Q512638
+外村 繁,001499,male,1902,1961,wikidata_sparql,Wikidata Q2442233
+村井 弦斎,000810,male,1863,1927,wikidata_sparql,Wikidata Q11522983
+柳川 春葉,000831,male,1877,1918,wikidata_sparql,Wikidata Q11534286
+岩野 泡鳴,000137,male,1873,1920,wikidata_sparql,Wikidata Q1506319
+岸田 国士,001154,male,1890,1954,wikidata_search_api,Wikidata Q1700094
+島木 健作,000008,male,1903,1945,wikidata_sparql,Wikidata Q2278889
+萩原 朔太郎,000067,male,1886,1942,wikidata_sparql,Wikidata Q583527
+押川 春浪,000077,male,1876,1914,wikidata_sparql,Wikidata Q7505122
+北条 民雄,000997,male,1914,1937,wikidata_sparql,Wikidata Q1259446
+里村 欣三,000219,male,1902,1945,wikidata_sparql,Wikidata Q11644595
+西尾 正,001143,male,1907,1949,wikidata_sparql,Wikidata Q11627764
+黒岩 涙香,000179,male,1862,1920,wikidata_sparql,Wikidata Q11179052
+富田 常雄,001958,male,1904,1967,wikidata_sparql,Wikidata Q3541671
+火野 葦平,001488,male,1907,1960,wikidata_sparql,Wikidata Q1440732
+木内 高音,000872,male,1896,1951,wikidata_sparql,Wikidata Q112106903
+松永 延造,000104,male,1895,1938,wikidata_sparql,Wikidata Q5381514
+鷹野 つぎ,000116,female,1890,1943,wikidata_sparql,Wikidata Q3541638
+久保田 万太郎,001692,male,1889,1963,wikidata_sparql,Wikidata Q461320
+中村 地平,001822,male,1908,1963,wikidata_sparql,Wikidata Q10875683
+久米 正雄,001151,male,1891,1952,wikidata_sparql,Wikidata Q1791984
+三上 於菟吉,000310,male,1891,1944,wikidata_sparql,Wikidata Q11354116
+池谷 信三郎,000398,male,1900,1933,wikidata_sparql,Wikidata Q1348713
+杉山 萠円,000969,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+相馬 泰三,001082,male,1885,1952,wikidata_sparql,Wikidata Q11582514
+沼田 一雅,001359,male,1873,1954,wikidata_sparql,Wikidata Q46484177
+高見 順,001823,male,1907,1965,wikidata_sparql,Wikidata Q2389134
+石川 啄木,000153,male,1886,1912,wikidata_sparql,Wikidata Q467747
+斎藤 緑雨,000565,male,1868,1904,wikidata_sparql,Wikidata Q3777938
+佐藤 紅緑,000575,male,1874,1949,wikidata_sparql,Wikidata Q11384332
+細井 和喜蔵,000371,male,1897,1925,wikidata_sparql,Wikidata Q11605793
+寺田 寅彦,000042,male,1878,1935,wikidata_sparql,Wikidata Q895919
+山下 利三郎,001208,male,1892,1952,wikidata_sparql,Wikidata Q106674400
+山本 禾太郎,000930,male,1889,1951,wikidata_sparql,Wikidata Q11045551
+若杉 鳥子,000331,female,1892,1937,wikidata_sparql,Wikidata Q102343182
+岡崎 雪声,001354,male,1854,1921,wikidata_sparql,Wikidata Q11473004
+羽志 主水,001305,male,1884,1957,wikidata_sparql,Wikidata Q106657811
+小栗 風葉,000241,male,1875,1926,wikidata_sparql,Wikidata Q11462045
+吉田 甲子太郎,001258,male,1894,1957,wikidata_sparql,Wikidata Q11413994
+大鹿 卓,001476,male,1898,1959,wikidata_sparql,Wikidata Q11442016
+広津 柳浪,000295,male,1861,1928,wikidata_sparql,Wikidata Q1620306
+徳冨 蘆花,000280,male,1868,1927,wikidata_sparql,Wikidata Q1396764
+加能 作次郎,000247,male,1885,1941,wikidata_sparql,Wikidata Q11398818
+豊田 三郎,001370,male,1907,1959,wikidata_sparql,Wikidata Q11633986
+賀川 豊彦,001468,male,1888,1960,wikidata_sparql,Wikidata Q731925
+片山 広子,001346,female,1878,1957,wikidata_sparql,Wikidata Q1262037
+蒲原 有明,001055,male,1875,1952,wikidata_sparql,Wikidata Q1722870
+片岡 鉄兵,000491,male,1894,1944,wikidata_sparql,Wikidata Q1735602
+辰野 九紫,001782,male,1892,1962,wikidata_sparql,Wikidata Q11637908
+神西 清,001157,male,1903,1957,wikidata_sparql,Wikidata Q1689627
+長与 善郎,001521,male,1888,1961,wikidata_sparql,Wikidata Q1595809
+長塚 節,000118,male,1879,1915,wikidata_sparql,Wikidata Q554810
+萠円山人,000972,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+萠円,000971,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+秋田 雨雀,001584,male,1883,1962,wikidata_sparql,Wikidata Q18349
+若林 玵蔵,001501,male,1857,1938,wikidata_sparql,Wikidata Q116765002
+田畑 修一郎,000273,male,1903,1943,wikidata_sparql,Wikidata Q11577173
+総生 寛,001500,male,1841,1894,wikidata_sparql,Wikidata Q11607680
+白柳 秀湖,000956,male,1884,1950,wikidata_sparql,Wikidata Q11579841
+饗庭 篁村,000374,male,1855,1922,wikidata_sparql,Wikidata Q380465
+関根 黙庵,001358,male,1863,1923,wikidata_sparql,Wikidata Q105261899
+長谷川 伸,001726,male,1884,1963,wikidata_sparql,Wikidata Q11653726
+かぐつち みどり,000968,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+池田 輝方,001352,male,1833,1921,wikidata_sparql,Wikidata Q11552146
+坪内 逍遥,000141,male,1859,1935,wikidata_sparql,Wikidata Q706196
+宮崎 湖処子,000805,male,1864,1922,wikidata_sparql,Wikidata Q17215285
+宮原 晃一郎,000809,male,1882,1945,wikidata_sparql,Wikidata Q11453398
+安藤 盛,001791,male,1893,1938,wikidata_sparql,Wikidata Q98431964
+宇野 浩二,001533,male,1891,1961,wikidata_sparql,Wikidata Q6455182
+宇田川 文海,001582,male,1848,1930,wikidata_sparql,Wikidata Q11449578
+妹尾 アキ夫,001568,male,1892,1962,wikidata_sparql,Wikidata Q11447148
+大杉 栄,000169,male,1885,1923,wikidata_sparql,Wikidata Q282172
+大坪 砂男,001824,male,1904,1965,wikidata_sparql,Wikidata Q11433737
+大下 宇陀児,001872,male,1896,1966,wikidata_sparql,Wikidata Q11431826
+塚原 健二郎,001876,male,1895,1965,wikidata_sparql,Wikidata Q11428402
+土田 耕平,001179,male,1895,1940,wikidata_sparql,Wikidata Q17215843
+十一谷 義三郎,000601,male,1897,1937,wikidata_sparql,Wikidata Q11404729
+児玉 花外,000553,male,1874,1943,wikidata_sparql,Wikidata Q11388754
+倉田 百三,000256,male,1891,1943,wikidata_sparql,Wikidata Q1792941
+伊藤 永之介,001454,male,1903,1959,wikidata_sparql,Wikidata Q1448642
+今野 大力,001471,male,1904,1935,wikidata_sparql,Wikidata Q17228567
+五十公野 清一,002049,male,1902,1966,wikidata_sparql,Wikidata Q11372057
+中谷 宇吉郎,001569,male,1900,1962,wikidata_sparql,Wikidata Q218021
+上田 敏,000235,male,1874,1916,wikidata_sparql,Wikidata Q640564
+上田 広,001903,male,1905,1966,wikidata_sparql,Wikidata Q11359800
+三鳥山人,000973,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+池田 蕉園,001351,female,1886,1917,wikidata_sparql,Wikidata Q11552123
+水谷 まさる,001074,male,1894,1950,wikidata_sparql,Wikidata Q15304293
+槙村 浩,001585,male,1912,1938,wikidata_search_api,Wikidata Q11542013
+槙本 楠郎,001175,male,1898,1956,wikidata_sparql,Wikidata Q11541935
+楠田 匡介,001866,male,1903,1966,wikidata_sparql,Wikidata Q22126593
+森田 草平,000826,male,1881,1949,wikidata_sparql,Wikidata Q6912360
+森下 雨村,001826,male,1890,1965,wikidata_sparql,Wikidata Q11539231
+桑木 厳翼,000542,male,1874,1946,wikidata_sparql,Wikidata Q11537559
+条野 採菊,001551,male,1832,1902,wikidata_sparql,Wikidata Q11523646
+李 孝石,001653,male,1907,1942,wikidata_sparql,Wikidata Q483075
+李 光洙,001601,male,1892,1950,wikidata_sparql,Wikidata Q495454
+木村 荘十,001894,male,1897,1967,wikidata_sparql,Wikidata Q11519088
+木村 小舟,001243,male,1881,1955,wikidata_sparql,Wikidata Q11518816
+とだ けん,000970,male,1889,1936,wikidata_sparql,Wikidata Q1005559
+折口 信夫,000933,male,1887,1953,wikidata_sparql,Wikidata Q3482286
+川上 眉山,000507,male,1869,1908,wikidata_sparql,Wikidata Q529950
+島田 清次郎,000595,male,1899,1930,wikidata_sparql,Wikidata Q11476948
+岡田 三郎助,001355,male,1869,1939,wikidata_sparql,Wikidata Q11473409
+山田 美妙,000843,male,1868,1910,wikidata_sparql,Wikidata Q1072569
+山中 峯太郎,001889,male,1885,1966,wikidata_sparql,Wikidata Q11466147
+尾上 梅幸,001356,male,1870,1934,wikidata_search_api,Wikidata Q11465072
+黒木 舜平,000974,male,1909,1948,wikidata_sparql,Wikidata Q317685
